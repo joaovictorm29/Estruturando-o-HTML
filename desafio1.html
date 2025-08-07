@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estruturando o HTML</title>
+</head>
+<body>
+    <header>
+        <h1>Estruturando o HTML</h1> <br><hr>
+            <p>Após a chegada do <u>HTML-5</u> houve uma mudança no processo de estruturação do seu código, nessa página você irá ver um pouco de como melhorar a estrutura da sua página e como deixá-la mais acessível</p>
+        <h2>Tópicos</h2>
+            <nav>
+                <ul>
+                    <li><a href="#estrutura">Estrutura adequada</a></li>
+                    <li><a href="#funcao">Função de cada Tag</a></li>
+                    <li><a href="#importancia">Importância de um HTML bem estruturado</a></li>
+                </ul>
+            </nav>
+    </header>
+    <main>
+        <section>
+            <h2 id="estrutura">Estrutura Adequada</h2>
+                <p>Após as novidades do <u>HTML-5</u>, foi deixada de lado aquela ideia de se moldar utilizando somente a tag<code> <div> </code>, atualmente, o mais apropriado é moldar seu site utilizando as tags <u>main</u>, <u>header</u> e <u>footer</u>. Além delas, para auxiliar essa estruturação é utilizado o <u>aside</u>, <u>section</u> e <u>nav</u>.</p>
+                <p>Todas essas tags vieram com o objetivo de facilitar a leitura de um código, pois antigamente era utilizado somente a tag <code><div></code> para todos os setores de uma página web, o que dificultava bastante a leitura do código, seja para corrigir algum problema da página ou até mesmo para atualizar algo. Portanto, agora, é possível ter uma leitura bem mais simplificada utilizando dessas novas tags. E para ajudar essa explicação, a imagem abaixo demonstra um pouco a maneira adequada de elaborar uma página web.</p>
+                    <img src="html-nao-semantico-html-semantico.webp" alt="Diferença do HTML semântico para o não semântico">
+        </section>
+        <section>
+            <h2 id="funcao">Função de cada Tag</h2>
+                <h3><code>main</code></h3>
+                 <p>Essa tag é de extrema importância, pois é nela onde ficará localizado o conteúdo principal da página e ela só pode aparecer <u>uma vez</u> por arquivo.</p>
+                <h3><code>header</code></h3>
+                    <p>Header é nada mais do que o nosso cabeçalho, seja para a página inteira ou de alguma seção específica, como por exemplo o menu de navegação de um site.</p>
+                <h3><code>footer</code></h3>
+                 <p>Footer já é para o rodapé do site, e assim como o header, ele pode ser ou para a página inteira ou para seções específicas, como informações de copyright ao final dos sites.</p>
+                <h3><code>aside</code></h3>
+                    <p>Aside seria para algum assunto que foge do assunto principal da página, um conteúdo complementar.</p>
+                <h3><code>section</code></h3>
+                    <p>Section é como se fosse <code>div</code>, porém mais semântica, deve-se utilizar para seções do assunto principal, basicamente, é um tipo de <code>div</code> do <code>main</code>.</p>
+             <h3><code>nav</code></h3>
+                    <p>Nav é a tag de navegação, nela geralmente ficam links que levam os usuários para outras partes do site e o mais recomendado é utilizá-la em menus de navegação no início ou no final da página.</p>
+        </section>
+        <section>
+            <h2 id="importancia">Importância de um HTML bem estruturado</h2>
+                <p>"Ah, Jotave, mas pra que o meu HTML precisa estar bem estruturado?"</p>
+                <p>Bom, o HTML bem estruturado vai bem mais além de ser organizado, você sabendo utilizar essas tags seu site ganha mais notoriedade nos mecanismos de busca do Google. O que isso significa? Significa que ajuda seu site a estar lá no topo quando alguma pessoa for tentar encontrá-lo na web.</p>
+                <p>Ademais, ele também proporciona uma maior acessibilidade para pessoas que precisam utilizar aqueles robôs que te falam o que está presente na página, pois há novas funções que são voltadas para isso.</p>
+        </section>
+    </main>
+</body>
+</html>
